@@ -1,5 +1,6 @@
 ## Ancestry Feats: 
 You select 1 ancestry feat at level 1.
+
 Note: We have plans for level 5 and 9, but the UI doesn’t like it and softlocks you if we turn them on right now
 
 ## Skill Feats:
