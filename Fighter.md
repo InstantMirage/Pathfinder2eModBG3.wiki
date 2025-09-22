@@ -1,16 +1,23 @@
 # Fighter Progression:
 
 Expert in simple weapons
+
 Expert in martial weapons
-Trained in advanced weapons
+
+Trained in advanced weapons (do we even have these?)
+
 Expert in unarmed attacks
 
 Trained in all armor
+
 Trained in unarmored defense
 
 Expert in Fortitude
+
 Expert in Reflex
+
 Trained in Will
+
 
 Expert in Perception
 
