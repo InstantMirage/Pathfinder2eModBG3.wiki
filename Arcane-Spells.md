@@ -21,17 +21,31 @@ Vampiric Exsanguination, Poltergeists Fury, Phantasmal Calamity, Never Mind, Nec
 
 **Notes:**
 Needle Darts should count as silver, though I don’t think that ever matters. 
+
 Friends is like a 5e charm person, I should probably remove it. 
+
 Telekinetic Projectile does require an item to toss, but you can throw bodies and all kinds of loose objects around with it. 
+
 Mage Hand is basically just the BG3 version; summons a little floating hand you can command to interact with stuff.
+
 Feather Fall is a buff spell, not a reaction. 
+
 Disguise Self is basically unchanged from BG3 because it has a ton of uses built-in. 
+
 Charm Person is the BG3 version. 
+
 Helpful Steps only makes a slanted staircase (not spiral stairs or ladders); I recommend having it to solve verticality issues you may face. 
+
 Command is basically the BG3 version with PF2 saves so its effects happen once immediately
+
 Create/Destroy water is the BG3 version
+
 Acid Grip has variants to use relative to the caster’s position. One pushes, one pulls, one doesn’t move the target at all
+
 Darkness and Darkvision are mostly BG3 effects I think
+
 Mirror Image would probably be crazy to code in right. I believe it uses the BG3 version.
+
 We didn’t bother to make Fascinated so something like Hypnotize doesn’t have it.
+
 Dive and Breach works a little differently. I think it's one short teleport and one long range teleport, but you only deal damage at the arrival location of each.
