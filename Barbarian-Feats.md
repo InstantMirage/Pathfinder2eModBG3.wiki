@@ -1,0 +1,2 @@
+RAW
+EmbraceThePain,FuriousGrab,UnbalancingSweep,FuriousSprint,Knockback,TangleOfBattle,DisarmingAssault,FollowUpAssault,InvulnerableRager,RenewedVigor,ShareRage,Thrash,BrutalBully,MageHunter,AttackOfOpportunity,OversizedThrow,Swipe,FuriousFinish,IntimidatingStrike,SecondWindRage,AcuteVision,RagingIntimidation,RagingThrower,SuddenCharge
