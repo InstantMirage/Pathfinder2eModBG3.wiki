@@ -1,0 +1,1 @@
+SpringFromShadows,Preparation,FantasticLeap,NimbleStrike,TacticalEntry,SlyStriker,OpportuneBackstab,NimbleRoll,InspiredStratagem,ImprovedPoisonWeapon,BlindFight,AnalyzeWeakness,LightStep,ShoveDown,SkirmishStrike,SlyDisarm,DreadStriker,PoisonWeapon,TheHarderTheyFall,TwinDistraction,BrutalBeating,MobilityPathfinder,NimbleDodge,TrapFinder,TwinFeint,YoureNext
