@@ -1,0 +1,1 @@
+QuickenedCasting,AdvancedSchoolSpellStuff,BondConservation,SpellProtectionArray,BespellStrikes,LinkedFocus,EnergyAblation,NonlethalSpell,Counterspell,ReachSpellshape,Familiar,SpellbookProdigy
