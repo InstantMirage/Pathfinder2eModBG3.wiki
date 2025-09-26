@@ -1,0 +1,1 @@
+IncredibleCompanionNimble,IncredibleCompanionSavage,ForestPassage,MatureAnimalCompanion,FireResistance,PoisonResistance,ReachSpellshape,AnimalOrder,FlameOrder,LeafOrder,StoneOrder,StormOrder,UntamedOrder,WaveOrder
