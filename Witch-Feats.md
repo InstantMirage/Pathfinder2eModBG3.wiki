@@ -1,0 +1,1 @@
+WitchBroom,QuickenedCasting,LessonOfDeath,LessonOfRenewal,SpiritFamiliar,StitchedFamiliar,CeremonialKnife,LessonOfShadow,LessonOfSnow,WildWitchArmaments,SympatheticStrike,LessonOfDreams,LessonOfLife,LessonOfProtection,LessonOfElements,LessonOfVengeance,Counterspell,ReachSpellshape,Cauldron,EldritchNails
