@@ -1,1 +1,1 @@
-DragonSpit_Acid,DragonSpit_Electric,DragonSpit_Fire,DragonSpit_Frost,BattleMedicine,FastMovement,FeatherStep,IncredibleInitiative,LightlyArmored,ModeratelyArmored,HeavilyArmored,MartialWeaponProficiency,Pet,ShieldBlock,Tough,QuickJump,Darkvision,NaturalSkill
+Dragon Spit Acid, Dragon Spit Electric, Dragon Spit Fire, Dragon Spit Frost, Battle Medicine, Fleet, Feather Step, Incredible Initiative, Lightly Armored, Moderately Armored, Heavily Armored, Martial Weapon Proficiency, Pet, Shield Block, Tough, Quick Jump, Darkvision, Natural Skill
