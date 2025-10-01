@@ -4,21 +4,39 @@ These references are for developers to maintain internal consistency.
 
 ### Resistances
 
-Resistances are handled through Osiris databases. This allows them to stack appropriately. In the main mod, they're defined in the INIT section of the PF2e_BonusStacking script.
+Resistances are handled through Osiris databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the PF2e_BonusStacking script.
 
 #### Input Statuses
 
-A set of statuses
+A set of statuses (_RESIST_INPUT and _WEAK_INPUT) use their duration as the resistance values and last for one turn. An example of this is the critical effect of [Frostbite](https://2e.aonprd.com/Spells.aspx?ID=1539), where the target has weakness equal to the spell's rank for one turn.
+
+#### Databases
+* DB_ResistValue(damage type, status ID, value)
+* DB_WeakValue(damage type, status ID, value)
+
+These databases give a fixed resistance/weakness value to a given status, such as [Resist Energy](https://2e.aonprd.com/Spells.aspx?ID=1651)
+
+* DB_ResistStacks(damage type, status ID)
+* DB_VulnStacks(damage type, status ID)
+
+These databases make a status give resistance/weakness equal to its duration, like the input statuses listed above.
+
+* DB_IntrinsicResistance(damage type, passive ID, value)
+* DB_AncestryResistance(damage type, passive ID)
+
+Unlike the values for statuses, these do not assign the output status. Damage reduction should be handled by the passive itself. Instead, they tell the script to take the value of the passive into account.
 
 ### Style
 
-Focus spells should be given their level
+These are principles that I (Kraken) follow when making content.
 
+Focus spells (not cantrips) should have their level be their lowest rank. This is documented on the spell's Nethys entry.
 
+If possible, use "action" style icons for focus spells rather than "spell" styled icons, so that they can stand out in contrast to the many slotted spells a caster has prepared. Spell icons have a brush strokes effect and they have a constant gray/brown background rather than matching the spell's color. As art assets are limited, this is more a suggestion, but it helps to keep it in mind.
 
 ### Scroll Templates
 
-TODO: Add all scroll templates to the scroll template regeneration script
+TODO: Add all scroll templates to the scroll template regeneration script by XiphiasRex
 #### A
 (ITEMROOT)LOOT_SCROLL_AcidArrow_0fa4bdab-9ef1-4575-b063-b3e9d359d593
 
