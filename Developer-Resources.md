@@ -1,14 +1,21 @@
 These references are for developers to maintain internal consistency.
 
 ## Scripts
+Scripts for the mod can be found here:
+[Khonsu](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Scripts/thoth/helpers/PF2_Conditions.khn),
+[Osiris](https://github.com/InstantMirage/Pathfinder2eModBG3/tree/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals).
 
 ### Bonus Stacking
 
 A tag can apply a status, item, or circumstance bonus from a boost, so that they can stack properly.
+[Source: PF2e_BonusStacking](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals/PF2e_BonusStacking.txt)
 
-Tag(OFF_GUARD) makes a creature off-guard to all attacks, which can be checked with the OffGuard() function.
+Tag(OFF_GUARD) makes a creature off-guard to all attacks, which can be checked with the
+[OffGuard()](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Scripts/thoth/helpers/PF2_Conditions.khn#L132)
+function.
 
-If you want to add a more specific stacked bonus, you can check if you have the general tags to not apply the bonus. Here's an example from ItemBonus1ReflexSaves.
+If you want to add a more specific stacked bonus, you can check if you have the general tags to not apply the bonus. Here's an example from
+[ItemBonus1ReflexSaves](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Public/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Stats/Generated/Data/Status_BOOST.txt#L673C12-L673C33):
 
     IF(not Tagged('ITEM_BON_2SAVES') and not Tagged('ITEM_BON_1SAVES') ):RollBonus(SavingThrow,1,Dexterity)
 
@@ -87,11 +94,14 @@ Dev note: Are we missing anything here?
 
 ### Resistances
 
-Resistances are handled through Osiris (Story) databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the PF2e_BonusStacking script.
+Resistances are handled through Osiris (Story) databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the [PF2e_BonusStacking](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals/PF2e_BonusStacking.txt) script.
 
 #### Input Statuses
 
-A set of statuses (_RESIST_INPUT and _WEAK_INPUT) use their duration as the resistance values and last for one turn. An example of this is the critical effect of [Frostbite](https://2e.aonprd.com/Spells.aspx?ID=1539), where the target has weakness equal to the spell's rank for one turn.
+A set of statuses
+([_RESIST_INPUT](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Public/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Stats/Generated/Data/Status_BOOST.txt#L2130)
+and [_WEAK_INPUT](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Public/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Stats/Generated/Data/Status_BOOST.txt#L5186))
+use their duration as the resistance values and last for one turn. An example of this is the critical effect of [Frostbite](https://2e.aonprd.com/Spells.aspx?ID=1539), where the target has weakness equal to the spell's rank for one turn.
 
 #### Databases
     DB_ResistValue(damage type, status ID, value)
