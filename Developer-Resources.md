@@ -109,7 +109,7 @@ These databases make a status give resistance/weakness equal to its duration, li
 
 Unlike the values for statuses, these do not assign the output status. Damage reduction should be handled by the passive itself. Instead, they tell the script to take the value of the passive into account.
 
-### Style
+## Style
 
 These are principles that I (Kraken) follow when making content.
 
@@ -117,7 +117,7 @@ Focus spells (not cantrips) should have their level be their lowest rank. This i
 
 If possible, use "action" style icons for focus spells rather than "spell" styled icons, so that they can stand out in contrast to the many slotted spells a caster has prepared. Spell icons have a brush strokes effect and they have a constant gray/brown background rather than matching the spell's color. As art assets are limited, this is more a suggestion, but it helps to keep it in mind.
 
-### Scroll Templates
+## Scroll Templates
 
 TODO: Add all scroll templates to the scroll template regeneration script by XiphiasRex
 #### A
