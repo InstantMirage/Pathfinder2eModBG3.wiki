@@ -2,9 +2,92 @@ These references are for developers to maintain internal consistency.
 
 ## Scripts
 
+### Bonus Stacking
+
+A tag can apply a status, item, or circumstance bonus from a boost, so that they can stack properly.
+
+Tag(OFF_GUARD) makes a creature off-guard to all attacks, which can be checked with the OffGuard() function.
+
+If you want to add a more specific stacked bonus, you can check if you have the general tags to not apply the bonus. Here's an example from ItemBonus1ReflexSaves.
+
+    IF(not Tagged('ITEM_BON_2SAVES') and not Tagged('ITEM_BON_1SAVES') ):RollBonus(SavingThrow,1,Dexterity)
+
+#### List of tags
+
+    //Item bonuses
+    ITEM_BON_1AC
+    ITEM_BON_2AC
+    
+    ITEM_BON_1SAVES
+    ITEM_BON_2SAVES
+    
+    ITEM_BON_1FORT
+    ITEM_BON_2FORT
+    ITEM_BON_1REFLEX
+    ITEM_BON_2REFLEX
+    ITEM_BON_1WILL
+    ITEM_BON_2WILL
+    
+    //Item penalties
+    ITEM_PEN_1SAVES
+    ITEM_PEN_2SAVES
+
+    ITEM_PEN_2REFLEX
+    ITEM_PEN_1WILL
+
+    //Status bonuses
+    STAT_BON_1ATTACK
+    STAT_BON_2ATTACK
+    
+    STAT_BON_1SPELLATTACK
+    
+    STAT_BON_1DAMAGE
+    STAT_BON_2DAMAGE
+    STAT_BON_3DAMAGE
+    
+    STAT_BON_1AC
+    STAT_BON_2AC
+    
+    STAT_BON_1SAVES
+    STAT_BON_2SAVES
+    STAT_BON_2WILL
+    
+    STAT_BON_1SKILLS
+    
+    STAT_BON_SPEED_05
+    STAT_BON_SPEED_10
+    STAT_BON_SPEED_15
+    STAT_BON_SPEED_20
+    
+    //Status penalties
+    STAT_PEN_1ATTACK
+    STAT_PEN_2ATTACK
+    
+    STAT_PEN_1DAMAGE
+    
+    STAT_PEN_1AC
+    STAT_PEN_2AC
+    
+    STAT_PEN_1SAVES
+    STAT_PEN_2SAVES
+    
+    STAT_PEN_1DC
+    STAT_PEN_2DC
+    
+    STAT_PEN_1REFLEX
+    STAT_PEN_2REFLEX
+    
+    STAT_PEN_1WILL
+    STAT_PEN_2WILL
+    
+    STAT_PEN_SPEED_05
+    STAT_PEN_SPEED_10
+
+Dev note: Are we missing anything here?
+
 ### Resistances
 
-Resistances are handled through Osiris databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the PF2e_BonusStacking script.
+Resistances are handled through Osiris (Story) databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the PF2e_BonusStacking script.
 
 #### Input Statuses
 
