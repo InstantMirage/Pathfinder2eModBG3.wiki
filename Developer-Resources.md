@@ -5,6 +5,30 @@ Scripts for the mod can be found here:
 [Khonsu](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Scripts/thoth/helpers/PF2_Conditions.khn),
 [Osiris](https://github.com/InstantMirage/Pathfinder2eModBG3/tree/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals).
 
+### Skills
+
+Skills have been converted to better match the ability they use in PF2e. This is how they're used vs their ID - significant mismatches are marked with an asterix (*).
+
+| 2e Skill     | BG3 Skill       | Ability |
+| ------------ | --------------- | ------- |
+| Acrobatics   | Acrobatics      | Dex     |
+| Arcana       | Arcana          | Int     |
+| Athletics    | Athletics       | Str     |
+| Crafting*     | Nature          | Int     |
+| Deception    | Deception       | Cha     |
+| Diplomacy    | Persuasion      | Cha     |
+| Intimidation | Intimidation    | Cha     |
+| Lore         | History         | Int     |
+| Medicine     | Medicine        | Wis     |
+| Nature*       | AnimalHandling | Wis     |
+| Occultism*    | Investigation   | Int     |
+| Performance  | Performance     | Cha     |
+| Religion*     | Insight         | Wis     |
+| Society*      | Religion        | Int     |
+| Stealth      | Stealth         | Dex     |
+| Survival     | Survival        | Wis     |
+| Thievery     | SleightOfHand | Dex     |
+
 ### Bonus Stacking
 
 A tag can apply a status, item, or circumstance bonus from a boost, so that they can stack properly.
