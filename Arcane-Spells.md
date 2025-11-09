@@ -1,5 +1,5 @@
 # **Cantrips:**
-Shield, Needle Darts*, Caustic Blast, Void Warp, Dancing Lights, Ignition, Friends†, Light, Mage Hand†, Minor Illusion, Puff of Poison, Frostbite, Electric Arc, Slashing Gust, Tangle Vine, Gouging Claw; Telekinetic Projectile*, Scatter Scree, Daze
+Shield, Needle Darts*, Caustic Blast, Void Warp, Dancing Lights, Ignition, Light, Mage Hand†, Minor Illusion, Puff of Poison, Frostbite, Electric Arc, Slashing Gust, Tangle Vine, Gouging Claw; Telekinetic Projectile*, Scatter Scree, Daze
 
 # **Rank 1:**
 Summon Animal, Enfeeble, Flourishing Flora, Runic Weapon, Feather Fall†; Disguise Self†,  Charm Person*, Longstrider, Thunderstrike, Sleep, Shockwave, Pummeling Rubble, Mystic Armor, Mudpit, Jump, Hydraulic Push, Helpful Steps*, Gust Of Wind, Grim Tendrils, Grease, Gravitational Pull, Force Barrage, Fear, Endure, Acidic Burst, Breathe Fire, Chilling Spray, Command†; Create or Destroy Water†, Dehydrate, Color Spray
@@ -24,8 +24,6 @@ Vampiric Exsanguination, Poltergeists Fury, Phantasmal Calamity, Never Mind, Nec
 † This spell functions as it does in BG3.
 
 Needle Darts should count as silver, though I don’t think that ever matters. 
-
-Friends is like a 5e charm person, I should probably remove it. 
 
 Telekinetic Projectile does require an item to toss, but you can throw bodies and all kinds of loose objects around with it. 
 
