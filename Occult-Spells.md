@@ -1,5 +1,5 @@
 # Cantrips:
-Shield, Needle Darts, Mage Hand, Friends, Dancing Lights, Light, Minor Illusion, Void Warp, Telekinetic Projectile, Daze
+Shield, Needle Darts, Mage Hand, Dancing Lights, Light, Minor Illusion, Void Warp, Telekinetic Projectile, Daze
 
 # Rank 1:
 Phantom Pain, Runic Weapon, Soothe, Sleep, Mystic Armor, Helpful Steps, Gravitational Pull, Force Barrage, Fear, Enfeeble, Endure, Dizzying Colors, Disguise Self, Charm Person, Bless, Bane, Command, Concordant Choir, Grim Tendrils
