@@ -81,7 +81,12 @@ If you want to add a more specific stacked bonus, you can check if you have the 
     
     STAT_BON_1SAVES
     STAT_BON_2SAVES
+    STAT_BON_1WILL
     STAT_BON_2WILL
+    STAT_BON_1REFLEX
+    STAT_BON_2REFLEX
+    STAT_BON_1FORT
+    STAT_BON_2FORT
     
     STAT_BON_1SKILLS
     
@@ -107,12 +112,37 @@ If you want to add a more specific stacked bonus, you can check if you have the 
     
     STAT_PEN_1REFLEX
     STAT_PEN_2REFLEX
-    
     STAT_PEN_1WILL
     STAT_PEN_2WILL
+    STAT_PEN_1FORT
+    STAT_PEN_2FORT
     
     STAT_PEN_SPEED_05
     STAT_PEN_SPEED_10
+
+    //Circumstance bonuses
+    CIRC_BON_1ATTACK
+    CIRC_BON_2ATTACK
+
+    CIRC_BON_1AC
+    CIRC_BON_2AC
+
+    CIRC_BON_1SAVES
+    CIRC_BON_2SAVES
+
+    CIRC_BON_1REFLEX
+    CIRC_BON_2REFLEX
+    CIRC_BON_1WILL
+    CIRC_BON_2WILL
+    CIRC_BON_1FORT
+    CIRC_BON_2FORT
+
+    //Circumstance penalties
+    CIRC_PEN_1ATTACK
+    CIRC_PEN_2ATTACK
+
+    CIRC_PEN_1AC
+    CIRC_PEN_2AC
 
 Dev note: Are we missing anything here?
 
