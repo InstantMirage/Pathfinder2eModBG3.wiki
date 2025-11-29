@@ -173,6 +173,9 @@ These databases make a status give resistance/weakness equal to its duration, li
 
 Unlike the values for statuses, these do not assign the output status. Damage reduction should be handled by the passive itself. Instead, they tell the script to take the value of the passive into account.
 
+### Short Rest Statuses
+If you need to apply a status that clears on short rest, simply add it to DB_ClearStatusOnShortRest in PF2e_GLO.
+
 ## Style
 
 These are principles that I (Kraken) follow when making content.
