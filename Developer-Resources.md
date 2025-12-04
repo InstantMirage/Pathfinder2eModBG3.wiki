@@ -176,6 +176,19 @@ Unlike the values for statuses, these do not assign the output status. Damage re
 ### Short Rest Statuses
 If you need to apply a status that clears on short rest, simply add it to DB_ClearStatusOnShortRest in PF2e_GLO.
 
+### Sustain
+Sustained spells add a status on the owner that allows the user to recast them.
+
+Here is an example of Requirement Conditions for a spell with a "sustained" duration. These conditions allow you to sustain the spell on condition duration 1 - "once per turn on subsequent turns". The Once per Turn cooldown is not necessary, but is good practice to put.
+
+     "RequirementConditions" "HasStatus('AnimatedAssault_Owner') and OwnerCanSustain('AnimatedAssault_Owner')"
+
+Some spells with "sustained" duration instead care about maintaining a specific status on the target, such as most witch hexes. In this case, both the owner and the target need to have a 2-duration status, but only the target's status duration matters for targeting. There shouldn't be a once-per-turn spell limit, as multiple instances of the spell can be sustained at once.
+
+    "TargetConditions" "CanSustainTarget('SHROUDOFNIGHT')"
+
+Some spells do not have a sustained duration, and instead the Sustain action represents an action that can be taken during that spell's duration.
+
 ## Style
 
 These are principles that I (Kraken) follow when making content.
