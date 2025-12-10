@@ -88,7 +88,8 @@ If you want to add a more specific stacked bonus, you can check if you have the 
     STAT_BON_1FORT
     STAT_BON_2FORT
     
-    STAT_BON_1SKILLS
+    STAT_BON_1[5e Skill Name]
+    STAT_BON_2[5e Skill Name]
     
     STAT_BON_SPEED_05
     STAT_BON_SPEED_10
@@ -103,6 +104,7 @@ If you want to add a more specific stacked bonus, you can check if you have the 
     
     STAT_PEN_1AC
     STAT_PEN_2AC
+    STAT_PEN_3AC
     
     STAT_PEN_1SAVES
     STAT_PEN_2SAVES
@@ -112,10 +114,16 @@ If you want to add a more specific stacked bonus, you can check if you have the 
     
     STAT_PEN_1REFLEX
     STAT_PEN_2REFLEX
+    STAT_PEN_3REFLEX
     STAT_PEN_1WILL
     STAT_PEN_2WILL
+    STAT_PEN_3WILL
     STAT_PEN_1FORT
     STAT_PEN_2FORT
+    STAT_PEN_3FORT
+
+    STAT_PEN_1[5e Skill Name]
+    STAT_PEN_2[5e Skill Name]
     
     STAT_PEN_SPEED_05
     STAT_PEN_SPEED_10
