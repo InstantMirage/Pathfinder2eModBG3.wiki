@@ -181,6 +181,9 @@ These databases make a status give resistance/weakness equal to its duration, li
 
 Unlike the values for statuses, these do not assign the output status. Damage reduction should be handled by the passive itself. Instead, they tell the script to take the value of the passive into account.
 
+## Distances
+We use a conversion of 5 feet => 2m for all distances in the game. The most notable exception to this is that reach weapons only provide 3m of range, because animations started looking quite silly at values higher than that.
+
 ## Short Rest Statuses
 If you need to apply a status that clears on short rest, simply add it to DB_ClearStatusOnShortRest in PF2e_GLO.
 
@@ -345,9 +348,25 @@ TODO: Add all scroll templates to the scroll template regeneration script by Xip
     (ITEMROOT)LOOT_SCROLL_WitchBolt_e69f52a4-3d86-4f08-a9b4-c70ba4cc3070
 
 # Style
+These are principles that we follow when making content in order to keep the presentation of information consistent.
 
-These are principles that I (Kraken) follow when making content.
+## Descriptions
+BG3's interface can be oppressive when displaying large amounts of spell information, and PF2e has some very long descriptions. Thankfully, some of the nuances that PF2e's descriptions cover can be ignored in the context of a video game.
+
+When implementing an action, spell, or feature, start with the original rules text from Nethys, and then make modifications from there to account for changes made. Distances and Damage values should be implemented as description parameters, and this might require some rewording of rules text (such as 'a persistent [1d4 slashing damage]' instead of '1d4 persistent slashing damage'. 
+
+Degrees of success can sometimes result in significant description bloat. For simple effects, it can be helpful to reduce the degrees of success information to prose, utilising brackets for critical effects e.g. "The target becomes frightened 1 on a success (frightened 2 on a critical success)."
+
+When writing descriptions for status effects that implement an action or spell's effect, remove the flavour text from the original ability.
+
+Make use of LSTags wherever possible, and especially for passives that grant abilities and abilities that apply statuses.
+
+## Spells
+In order for spells to be cast using slots at higher ranks, they require an explicit version of that spell defined for each spell slot rank, even when they don't have any effect when upcast.
+
+Spells should have their level set to their lowest available rank, even on their upcast variants.
 
 Focus spells (not cantrips) should have their level be their lowest rank. This is documented on the spell's Nethys entry.
 
+## Icons
 If possible, use "action" style icons for focus spells rather than "spell" styled icons, so that they can stand out in contrast to the many slotted spells a caster has prepared. Spell icons have a brush strokes effect and they have a constant gray/brown background rather than matching the spell's color. As art assets are limited, this is more a suggestion, but it helps to keep it in mind.
