@@ -5,7 +5,7 @@ Scripts for the mod can be found here:
 [Khonsu](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Scripts/thoth/helpers/PF2_Conditions.khn),
 [Osiris](https://github.com/InstantMirage/Pathfinder2eModBG3/tree/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals).
 
-### Skills
+## Skills
 
 Skills have been converted to better match the ability they use in PF2e. This is how they're used vs their ID - significant mismatches are marked with an asterix (*).
 
@@ -29,7 +29,7 @@ Skills have been converted to better match the ability they use in PF2e. This is
 | Survival     | Survival        | Wis     |
 | Thievery     | SleightOfHand | Dex     |
 
-### Bonus Stacking
+## Bonus Stacking
 
 A tag can apply a status, item, or circumstance bonus from a boost, so that they can stack properly.
 [Source: PF2e_BonusStacking](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals/PF2e_BonusStacking.txt)
@@ -43,7 +43,7 @@ If you want to add a more specific stacked bonus, you can check if you have the 
 
     IF(not Tagged('ITEM_BON_2SAVES') and not Tagged('ITEM_BON_1SAVES') ):RollBonus(SavingThrow,1,Dexterity)
 
-#### List of tags
+### List of tags
 
     //Item bonuses
     ITEM_BON_1AC
@@ -154,18 +154,18 @@ If you want to add a more specific stacked bonus, you can check if you have the 
 
 Dev note: Are we missing anything here?
 
-### Resistances
+## Resistances
 
 Resistances are handled through Osiris (Story) databases. This allows them to stack appropriately, with the actual effects calculated and turned into an output status. In the main mod, they're defined in the INIT section of the [PF2e_BonusStacking](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Mods/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Story/RawFiles/Goals/PF2e_BonusStacking.txt) script.
 
-#### Input Statuses
+### Input Statuses
 
 A set of statuses
 ([_RESIST_INPUT](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Public/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Stats/Generated/Data/Status_BOOST.txt#L2130)
 and [_WEAK_INPUT](https://github.com/InstantMirage/Pathfinder2eModBG3/blob/d9a3f92bfb007d311766f14d02b16bc0873f03a6/Public/Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090/Stats/Generated/Data/Status_BOOST.txt#L5186))
 use their duration as the resistance values and last for one turn. An example of this is the critical effect of [Frostbite](https://2e.aonprd.com/Spells.aspx?ID=1539), where the target has weakness equal to the spell's rank for one turn.
 
-#### Databases
+### Databases
     DB_ResistValue(damage type, status ID, value)
     DB_WeakValue(damage type, status ID, value)
 
@@ -181,10 +181,10 @@ These databases make a status give resistance/weakness equal to its duration, li
 
 Unlike the values for statuses, these do not assign the output status. Damage reduction should be handled by the passive itself. Instead, they tell the script to take the value of the passive into account.
 
-### Short Rest Statuses
+## Short Rest Statuses
 If you need to apply a status that clears on short rest, simply add it to DB_ClearStatusOnShortRest in PF2e_GLO.
 
-### Sustain
+## Sustain
 Sustained spells add a status on the owner that allows the user to recast them.
 
 Here is an example of Requirement Conditions for a spell with a "sustained" duration. These conditions allow you to sustain the spell on condition duration 1 - "once per turn on subsequent turns". The Once per Turn cooldown is not necessary, but is good practice to put.
@@ -195,15 +195,7 @@ Some spells with "sustained" duration instead care about maintaining a specific 
 
     "TargetConditions" "CanSustainTarget('SHROUDOFNIGHT')"
 
-Some spells do not have a sustained duration, and instead the Sustain action represents an action that can be taken during that spell's duration.
-
-## Style
-
-These are principles that I (Kraken) follow when making content.
-
-Focus spells (not cantrips) should have their level be their lowest rank. This is documented on the spell's Nethys entry.
-
-If possible, use "action" style icons for focus spells rather than "spell" styled icons, so that they can stand out in contrast to the many slotted spells a caster has prepared. Spell icons have a brush strokes effect and they have a constant gray/brown background rather than matching the spell's color. As art assets are limited, this is more a suggestion, but it helps to keep it in mind.
+Some spells do not have a sustained duration, and instead the Sustain action represents an action that can be taken during that spell's duration. Some spells have actions taken by sustaining them, but also have a sustained duration. In those cases, it is reasonable to not add the once per turn cooldown.
 
 ## Scroll Templates
 
@@ -351,3 +343,11 @@ TODO: Add all scroll templates to the scroll template regeneration script by Xip
     (ITEMROOT)LOOT_SCROLL_WallOfStone_d13587f4-a1f4-4833-bd1e-da1c7951d680
     (ITEMROOT)LOOT_SCROLL_Web_2eedb4ac-47fa-4039-9684-8b4bb0923a26
     (ITEMROOT)LOOT_SCROLL_WitchBolt_e69f52a4-3d86-4f08-a9b4-c70ba4cc3070
+
+# Style
+
+These are principles that I (Kraken) follow when making content.
+
+Focus spells (not cantrips) should have their level be their lowest rank. This is documented on the spell's Nethys entry.
+
+If possible, use "action" style icons for focus spells rather than "spell" styled icons, so that they can stand out in contrast to the many slotted spells a caster has prepared. Spell icons have a brush strokes effect and they have a constant gray/brown background rather than matching the spell's color. As art assets are limited, this is more a suggestion, but it helps to keep it in mind.
