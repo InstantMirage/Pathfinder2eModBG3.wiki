@@ -205,6 +205,8 @@ A number of Khonsu helper functions exist of the format [trait]Spell(). Whilst t
 
 Of particular note is the ConcentrateSpell() helper. This is added to both the target conditions and requirement conditions of many spells as, despite checking context.Source. Whilst its mechanical conditions would be best suited to just the RequirementConditions field, it is not possible to detect strings in that field with HasStringInSpellConditions(), so it is doubled up in TargetConditions for the sake of interrupts such as Stupefied.
 
+Note that it is also possible to make variants of these helpers, such as RageConcentrateSpell(), that will still pass the HasStringInSpellConditions() check whilst providing different condition behaviour.
+
 ## Scroll Templates
 
 TODO: Add all scroll templates to the scroll template regeneration script by XiphiasRex
