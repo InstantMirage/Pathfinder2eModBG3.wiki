@@ -200,6 +200,11 @@ Some spells with "sustained" duration instead care about maintaining a specific 
 
 Some spells do not have a sustained duration, and instead the Sustain action represents an action that can be taken during that spell's duration. Some spells have actions taken by sustaining them, but also have a sustained duration. In those cases, it is reasonable to not add the once per turn cooldown.
 
+## Spell Traits
+A number of Khonsu helper functions exist of the format [trait]Spell(). Whilst these provide some useful shortcuts for common target conditions, they are also intended to be detectable by passives and interrupts using HasStringInSpellConditions('[trait]Spell'). For example, if you want to give a target a bonus to saving throws from spells with the Visual trait, you can use HasStringInSpellConditions('VisualSpell') in the conditions. Note that such traits will not necessarily be passed on to the statuses that spell applies, such as in the case of an OnApplyRoll save. 
+
+Of particular note is the ConcentrateSpell() helper. This is added to both the target conditions and requirement conditions of many spells as, despite checking context.Source. Whilst its mechanical conditions would be best suited to just the RequirementConditions field, it is not possible to detect strings in that field with HasStringInSpellConditions(), so it is doubled up in TargetConditions for the sake of interrupts such as Stupefied.
+
 ## Scroll Templates
 
 TODO: Add all scroll templates to the scroll template regeneration script by XiphiasRex
