@@ -1,7 +1,7 @@
 ### Ancestry Feats: 
-You select 1 ancestry feat at level 1.
+You select 1 ancestry feat at levels 1, 5, and 9.
 
-Note: We have plans for level 5 and 9, but the UI doesn’t like it and softlocks you if we turn them on right now.
+Note: We have plans for level 5 and 9, but no unique content yet.
 
 ### Skill Feats:
 The BG3 PF2 mod does not grant skill feats at 2nd level and every 2 levels after. Certain skill feats can be taken as a general feat.
