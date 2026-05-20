@@ -207,6 +207,11 @@ Of particular note is the ConcentrateSpell() helper. This is added to both the t
 
 Note that it is also possible to make variants of these helpers, such as RageConcentrateSpell(), that will still pass the HasStringInSpellConditions() check whilst providing different condition behaviour.
 
+## Dying and Wounded
+Via the use of the DownedStatus() boost, the mod replaces the base game's death save status with an incapacitation status, DOWNED_2E_1. Instead of rolling 5e death saves, this status applies a boost status, DYING_2E_1, which has a flat check on turn. On a failure, DYING_2E_2 replaces it, and so on. Succeeding the flat check on DYING_2E_1 removes the DOWNED_2E status and heals 1 HP. The removal of the DOWNED_2E status applies a WOUNDED condition, or increases it, and applies the UNCONSCIOUS condition if the target was not revived via healing.
+
+The WOUNDED conditions make further use of DownedStatus() to point to DOWNED_2E_2 and DOWNED_2E_3, or in the case of WOUNDED_3, an instant death status. DOWNED_2E_2 and DOWNED_2E_3 are almost identical to DOWNED_2E_1, but each apply a different DYING_2E status when applied. 
+
 ## Scroll Templates
 
 TODO: Add all scroll templates to the scroll template regeneration script by XiphiasRex
